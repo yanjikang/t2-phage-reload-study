@@ -1,0 +1,6 @@
+policy,fault,n,confirmation_count,interruptions,extra_starts,recovery_min_s,recovery_median_s,recovery_max_s
+baseline,normal,5,2,0,0,4.418,4.428,4.971
+candidate,after_load,5,1,0,0,3.67,3.975,4.673
+candidate,after_unload,5,1,0,0,3.815,4.316,4.973
+candidate,before_unload,5,1,0,0,3.664,4.711,4.965
+candidate,normal,5,1,0,0,4.009,4.56,4.799

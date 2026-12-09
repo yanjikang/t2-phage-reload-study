@@ -1,0 +1,6 @@
+__pycache__/
+validation-run/
+*.sqlite
+*.sqlite-*
+*.jsonl
+*.log
